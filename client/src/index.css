@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  color: #1f2937;
+  background:
+    radial-gradient(circle at top left, rgba(245, 158, 11, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(20, 184, 166, 0.15), transparent 25%),
+    linear-gradient(180deg, #fbf7ef 0%, #f4f6f2 100%);
+  font-family:
+    "Instrument Sans",
+    "Inter",
+    system-ui,
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.ProseMirror {
+  min-height: 24rem;
+  outline: none;
+}
+
+.ProseMirror h1 {
+  font-size: 1.875rem;
+  line-height: 1.1;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.ProseMirror p {
+  margin: 0.75rem 0;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 1.5rem;
+}
+
+.ProseMirror blockquote {
+  border-left: 3px solid #d1d5db;
+  margin: 1rem 0;
+  padding-left: 1rem;
+  color: #4b5563;
+}
