@@ -6,19 +6,22 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "prisma generate && tsc -p tsconfig.json",
-    "start": "node dist/index.js",
-    "test": "tsx prisma/setup.ts && prisma generate && vitest run",
-    "db:migrate": "tsx prisma/setup.ts && prisma generate",
-    "db:seed": "tsx prisma/setup.ts && prisma generate && tsx prisma/seed.ts"
+    "start": "node dist/src/index.js",
+    "test": "prisma migrate deploy && prisma generate && vitest run",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed",
+    "db:import-sqlite": "prisma generate && tsx prisma/import-sqlite.ts"
   },
   "dependencies": {
-    "@prisma/adapter-better-sqlite3": "^7.8.0",
+    "@prisma/adapter-pg": "^7.8.0",
     "@prisma/client": "^7.8.0",
-    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.11.1",
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^5.1.0",
     "multer": "^2.0.2",
+    "pg": "^8.22.0",
     "zod": "^4.1.5"
   },
   "devDependencies": {

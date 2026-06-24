@@ -4,8 +4,6 @@ server/node_modules
 client/dist
 server/dist
 server/generated
-server/prisma/dev.db
-server/prisma/dev.db-journal
 .DS_Store
 client/.env
 server/.env
